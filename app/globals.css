@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --animate-blob: blob 7s infinite;
+  --color-indigo-50: #f0f9ff;
+  --color-indigo-100: #e0f2fe;
+  --color-indigo-200: #bae6fd;
+  --color-indigo-300: #7dd3fc;
+  --color-indigo-400: #38bdf8;
+  --color-indigo-500: #1bacfe;
+  --color-indigo-600: #1bacfe;
+  --color-indigo-700: #0ea5e9;
+  --color-indigo-800: #0284c7;
+  --color-indigo-900: #0369a1;
+
+  --color-green-50: #f7fee7;
+  --color-green-100: #ecfccb;
+  --color-green-200: #d9f99d;
+  --color-green-300: #bef264;
+  --color-green-400: #a3e635;
+  --color-green-500: #71fb21;
+  --color-green-600: #71fb21;
+  --color-green-700: #4d7c0f;
+  
+  @keyframes blob {
+    0% {
+      transform: translate(0px, 0px) scale(1);
+    }
+    33% {
+      transform: translate(30px, -50px) scale(1.1);
+    }
+    66% {
+      transform: translate(-20px, 20px) scale(0.9);
+    }
+    100% {
+      transform: translate(0px, 0px) scale(1);
+    }
+  }
+}
+
+@layer utilities {
+  .animation-delay-2000 {
+    animation-delay: 2s;
+  }
+  .animation-delay-4000 {
+    animation-delay: 4s;
+  }
+}
